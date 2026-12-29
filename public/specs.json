@@ -1,0 +1,337 @@
+{
+  "version": "2026.12",
+  "updatedAt": "2026-12-29",
+  "defaultSpecId": "cn-1inch",
+  "groups": [
+    { "id": "common", "name": "常用寸照" },
+    { "id": "border", "name": "出入境 / 签证" },
+    { "id": "exam", "name": "考试报名" },
+    { "id": "other", "name": "其他场景" }
+  ],
+  "note": "本文件为规格库，新增证件照规格只需追加一条 spec，无需改动代码。像素尺寸按 dpi 由毫米尺寸换算并取整；headRatio 为「头顶到下巴」占照片高度的比例，eyeLine 为「眼睛水平线距照片顶部」占照片高度的比例。",
+  "specs": [
+    {
+      "id": "cn-1inch",
+      "name": "一寸",
+      "group": "common",
+      "widthPx": 295,
+      "heightPx": 413,
+      "dpi": 300,
+      "mm": { "width": 25, "height": 35 },
+      "background": { "allowed": ["white", "blue", "red"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.7, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.035
+      },
+      "file": { "format": "jpg", "minKB": 15, "maxKB": 100 },
+      "notes": "最常用的证件照尺寸，白底多用于考试与证件，蓝底多用于社保/入职。"
+    },
+    {
+      "id": "cn-1inch-small",
+      "name": "小一寸",
+      "group": "common",
+      "widthPx": 260,
+      "heightPx": 378,
+      "dpi": 300,
+      "mm": { "width": 22, "height": 32 },
+      "background": { "allowed": ["white", "blue", "red"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.7, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.035
+      },
+      "file": { "format": "jpg", "minKB": 10, "maxKB": 80 },
+      "notes": "常用于驾驶证、体检表等。"
+    },
+    {
+      "id": "cn-1inch-large",
+      "name": "大一寸",
+      "group": "common",
+      "widthPx": 390,
+      "heightPx": 567,
+      "dpi": 300,
+      "mm": { "width": 33, "height": 48 },
+      "background": { "allowed": ["white", "blue", "red"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.58, "max": 0.68, "target": 0.63 },
+        "eyeLine": { "min": 0.37, "max": 0.47, "target": 0.42 },
+        "centerTolerance": 0.035
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 120 },
+      "notes": "与护照尺寸接近，部分考试与职称报名使用。"
+    },
+    {
+      "id": "cn-2inch",
+      "name": "二寸",
+      "group": "common",
+      "widthPx": 413,
+      "heightPx": 579,
+      "dpi": 300,
+      "mm": { "width": 35, "height": 49 },
+      "background": { "allowed": ["white", "blue", "red"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.57, "max": 0.67, "target": 0.62 },
+        "eyeLine": { "min": 0.36, "max": 0.46, "target": 0.41 },
+        "centerTolerance": 0.035
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 120 },
+      "notes": "毕业证、职称证、部分签证材料常用。"
+    },
+    {
+      "id": "cn-2inch-small",
+      "name": "小二寸",
+      "group": "common",
+      "widthPx": 413,
+      "heightPx": 531,
+      "dpi": 300,
+      "mm": { "width": 35, "height": 45 },
+      "background": { "allowed": ["white", "blue", "red"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.72, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.035
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 120 },
+      "notes": "又称「护照尺寸」，出入境材料与部分签证通用。"
+    },
+    {
+      "id": "cn-passport",
+      "name": "护照",
+      "group": "border",
+      "widthPx": 390,
+      "heightPx": 567,
+      "dpi": 300,
+      "mm": { "width": 33, "height": 48 },
+      "background": { "allowed": ["white"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.58, "max": 0.68, "target": 0.63 },
+        "eyeLine": { "min": 0.37, "max": 0.47, "target": 0.42 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 30, "maxKB": 80 },
+      "notes": "白底、免冠、不戴首饰，头部居中，露耳露眉。"
+    },
+    {
+      "id": "hk-macau-permit",
+      "name": "港澳通行证",
+      "group": "border",
+      "widthPx": 390,
+      "heightPx": 567,
+      "dpi": 300,
+      "mm": { "width": 33, "height": 48 },
+      "background": { "allowed": ["white"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.58, "max": 0.68, "target": 0.63 },
+        "eyeLine": { "min": 0.37, "max": 0.47, "target": 0.42 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 80 },
+      "notes": "与护照同规格，白底。"
+    },
+    {
+      "id": "schengen-visa",
+      "name": "申根签证",
+      "group": "border",
+      "widthPx": 413,
+      "heightPx": 531,
+      "dpi": 300,
+      "mm": { "width": 35, "height": 45 },
+      "background": { "allowed": ["white", "grey"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.7, "max": 0.8, "target": 0.75 },
+        "eyeLine": { "min": 0.42, "max": 0.5, "target": 0.46 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 120 },
+      "notes": "头部占比 70%–80%，浅色背景，近 6 个月内拍摄。"
+    },
+    {
+      "id": "us-visa",
+      "name": "美国签证",
+      "group": "border",
+      "widthPx": 600,
+      "heightPx": 600,
+      "dpi": 300,
+      "mm": { "width": 51, "height": 51 },
+      "background": { "allowed": ["white"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.5, "max": 0.69, "target": 0.6 },
+        "eyeLine": { "min": 0.31, "max": 0.44, "target": 0.375 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 0, "maxKB": 240 },
+      "notes": "2×2 英寸正方形，白底，头部 1–1 3/8 英寸，眼睛距底部 1 1/8–1 3/8 英寸。"
+    },
+    {
+      "id": "jp-visa",
+      "name": "日本签证",
+      "group": "border",
+      "widthPx": 531,
+      "heightPx": 531,
+      "dpi": 300,
+      "mm": { "width": 45, "height": 45 },
+      "background": { "allowed": ["white"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.72, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 100 },
+      "notes": "45×45mm 正方形，白底，头部约 32–36mm。"
+    },
+    {
+      "id": "uk-visa",
+      "name": "英国签证",
+      "group": "border",
+      "widthPx": 413,
+      "heightPx": 531,
+      "dpi": 300,
+      "mm": { "width": 35, "height": 45 },
+      "background": { "allowed": ["white", "grey"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.58, "max": 0.72, "target": 0.65 },
+        "eyeLine": { "min": 0.38, "max": 0.5, "target": 0.44 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 120 },
+      "notes": "浅色背景，面部清晰无遮挡。"
+    },
+    {
+      "id": "exam-teacher",
+      "name": "教师资格证",
+      "group": "exam",
+      "widthPx": 295,
+      "heightPx": 413,
+      "dpi": 300,
+      "mm": { "width": 25, "height": 35 },
+      "background": { "allowed": ["white", "blue"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.7, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.035
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 200 },
+      "notes": "一寸白底，报名系统通常要求 200KB 以内。"
+    },
+    {
+      "id": "exam-cet",
+      "name": "四六级 / 小尺寸",
+      "group": "exam",
+      "widthPx": 144,
+      "heightPx": 192,
+      "dpi": 300,
+      "mm": { "width": 12, "height": 16 },
+      "background": { "allowed": ["white", "blue"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.72, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.04
+      },
+      "file": { "format": "jpg", "minKB": 5, "maxKB": 30 },
+      "notes": "144×192 小图，严格限制体积，适合小 KB 场景。"
+    },
+    {
+      "id": "exam-ncre",
+      "name": "计算机等级考试",
+      "group": "exam",
+      "widthPx": 144,
+      "heightPx": 192,
+      "dpi": 300,
+      "mm": { "width": 12, "height": 16 },
+      "background": { "allowed": ["white", "blue"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.72, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.04
+      },
+      "file": { "format": "jpg", "minKB": 5, "maxKB": 30 },
+      "notes": "黑白或彩色均可，头部居中，露双耳。"
+    },
+    {
+      "id": "exam-civil",
+      "name": "公务员报名",
+      "group": "exam",
+      "widthPx": 295,
+      "heightPx": 413,
+      "dpi": 300,
+      "mm": { "width": 25, "height": 35 },
+      "background": { "allowed": ["white", "blue", "red"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.7, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 10, "maxKB": 100 },
+      "notes": "一寸标准照，部分省份要求 30–50KB。"
+    },
+    {
+      "id": "exam-postgraduate",
+      "name": "考研 / 学信网",
+      "group": "exam",
+      "widthPx": 480,
+      "heightPx": 640,
+      "dpi": 300,
+      "mm": { "width": 40.6, "height": 54.2 },
+      "background": { "allowed": ["white", "blue"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.56, "max": 0.68, "target": 0.62 },
+        "eyeLine": { "min": 0.36, "max": 0.46, "target": 0.41 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 20, "maxKB": 200 },
+      "notes": "3:4 比例，白底或蓝底，露双耳双眉。"
+    },
+    {
+      "id": "social-security",
+      "name": "社保卡",
+      "group": "other",
+      "widthPx": 358,
+      "heightPx": 441,
+      "dpi": 350,
+      "mm": { "width": 26, "height": 32 },
+      "background": { "allowed": ["white"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.72, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 9, "maxKB": 30 },
+      "notes": "26×32mm 白底，头像清晰。"
+    },
+    {
+      "id": "driver-license",
+      "name": "驾驶证",
+      "group": "other",
+      "widthPx": 260,
+      "heightPx": 378,
+      "dpi": 300,
+      "mm": { "width": 22, "height": 32 },
+      "background": { "allowed": ["white"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.6, "max": 0.7, "target": 0.66 },
+        "eyeLine": { "min": 0.38, "max": 0.48, "target": 0.43 },
+        "centerTolerance": 0.03
+      },
+      "file": { "format": "jpg", "minKB": 10, "maxKB": 60 },
+      "notes": "白底小一寸，深色衣服效果更好。"
+    },
+    {
+      "id": "resume-avatar",
+      "name": "简历头像",
+      "group": "other",
+      "widthPx": 300,
+      "heightPx": 400,
+      "dpi": 300,
+      "mm": { "width": 25.4, "height": 33.9 },
+      "background": { "allowed": ["white", "blue", "red", "grey"], "default": "white" },
+      "face": {
+        "headRatio": { "min": 0.5, "max": 0.68, "target": 0.58 },
+        "eyeLine": { "min": 0.33, "max": 0.46, "target": 0.38 },
+        "centerTolerance": 0.05
+      },
+      "file": { "format": "jpg", "minKB": 0, "maxKB": 300 },
+      "notes": "3:4 头像，构图稍松，便于排版。"
+    }
+  ]
+}
