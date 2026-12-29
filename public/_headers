@@ -1,0 +1,10 @@
+# 带内容 hash 的构建产物：长期 immutable 缓存
+# 先用 "! " 摘掉 Pages 默认的 must-revalidate，否则两个 Cache-Control 会拼接失效
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+# MediaPipe wasm 文件名不含 hash，只给一周缓存，避免升级后长期命中旧文件
+/mediapipe/wasm/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
