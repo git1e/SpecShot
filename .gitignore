@@ -18,6 +18,9 @@ public/mediapipe
 # 分享打包产物
 .trae-html-share-packages
 
+# wrangler 本地缓存与 .dev.vars
+.wrangler
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
